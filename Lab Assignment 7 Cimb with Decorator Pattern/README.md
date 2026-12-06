@@ -66,23 +66,8 @@ classDiagram
     Cimb ..> BankAccount : uses
 ```
 
-## Files
 
-| File | Description |
-|------|-------------|
-| `BankAccount.java` | Component interface |
-| `BankAccountDecorator.java` | Decorator interface (extends `BankAccount`) |
-| `SavingsAccount.java` | Concrete component |
-| `GSave.java` | Concrete decorator (2.5%, adds GCash Transfer) |
-| `UpSave.java` | Concrete decorator (4.0%, adds With Insurance) |
-| `Cimb.java` | Main class (given code, unmodified) |
 
-## How to run
-
-```
-javac *.java
-java Cimb
-```
 
 ## Sample Output
 
