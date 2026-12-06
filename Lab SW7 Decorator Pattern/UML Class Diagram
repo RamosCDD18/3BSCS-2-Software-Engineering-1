@@ -1,0 +1,41 @@
+## UML Class Diagram
+
+```mermaid
+classDiagram
+    class Coffee {
+        <<interface>>
+        +getDescription() String
+        +getCost() double
+    }
+    class BlackCoffee {
+        +getDescription() String
+        +getCost() double
+    }
+    class CoffeeDecorator {
+        <<abstract>>
+        -wrappedCoffee Coffee
+        +CoffeeDecorator(Coffee)
+        +setWrappedCoffee(Coffee) void
+        +getDescription() String
+        +getCost() double
+    }
+    class Milk {
+        +getDescription() String
+        +getCost() double
+    }
+    class CaramelSyrup {
+        +getDescription() String
+        +getCost() double
+    }
+    class Brewtiful {
+        +main(String[] args)$ void
+    }
+
+    Coffee <|.. BlackCoffee
+    Coffee <|.. CoffeeDecorator
+    CoffeeDecorator <|-- Milk
+    CoffeeDecorator <|-- CaramelSyrup
+    CoffeeDecorator o-- Coffee : wraps
+    Brewtiful ..> Coffee : uses
+```
+
